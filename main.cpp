@@ -18,16 +18,17 @@
 #include <type_traits>
 using namespace std;
 
-const double DEFAULT_LATE_FEE = 300.0;
-const double DEFAULT_DAMAGE_FEE = 500.0;
-const int LOW_AVAILABILITY_LIMIT = 2;
+const double default_latefee = 300.0;
+const double default_damage_fee = 500.0;
+const int low_availability_limit = 2;
 
 // These functions take input safely and check dates before they are used.
 // Keeping input validation here avoids repeating the same checks in every menu.
 // --------------------------- DATE AND INPUT FUNCTIONS ---------------------------
 
 // input function; cin/getline and input validation.
-string getLine(const string& prompt) {
+string getLine(const string& prompt)
+ {
  cout << prompt;
  string value;
  getline(cin, value);
